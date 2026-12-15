@@ -1,0 +1,123 @@
+---
+import { Icon } from 'astro-icon/components'
+import type { ShowcaseProject } from '../../data/projects'
+
+interface Props {
+  project: ShowcaseProject
+  variant?: 'compact' | 'full'
+  class?: string
+  style?: string
+}
+
+const { project, variant = 'compact', class: className, style } = Astro.props
+const isExternal = project.href.startsWith('http')
+const linkLabel = isExternal ? '查看 GitHub' : '阅读知识库'
+---
+
+<article
+  class:list={[
+    'card-base group relative flex h-full flex-col border border-black/[0.05] dark:border-white/[0.07]',
+    className,
+  ]}
+  style={style}
+>
+  <div
+    class="h-1 w-full"
+    style={`background: linear-gradient(90deg, ${project.accent}, transparent);`}
+    aria-hidden="true"
+  ></div>
+
+  {
+    variant === 'full' && project.cover && (
+      <a
+        href={project.href}
+        class="relative block overflow-hidden border-b border-black/[0.05] bg-black/5 dark:border-white/[0.07]"
+        aria-label={project.title}
+      >
+        <img
+          src={project.cover}
+          alt={project.coverAlt ?? ''}
+          class="aspect-[16/9.5] w-full object-cover object-top transition duration-500 group-hover:scale-[1.015]"
+          loading="lazy"
+          decoding="async"
+        />
+      </a>
+    )
+  }
+
+  <div class="flex grow flex-col gap-3.5 p-5 md:p-6">
+    <div class="flex items-start justify-between gap-4">
+      <p
+        class="pt-1 text-[0.65rem] font-bold uppercase tracking-[0.2em] text-black/40 dark:text-white/40"
+      >
+        {project.kicker}
+      </p>
+      <span
+        class="flex size-10 shrink-0 items-center justify-center rounded-xl"
+        style={`background: color-mix(in srgb, ${project.accent} 14%, transparent); color: ${project.accent};`}
+      >
+        <Icon name={project.icon} class="text-[1.4rem]" />
+      </span>
+    </div>
+
+    <div>
+      <h3 class="text-[1.45rem] font-bold leading-tight text-90">
+        <a
+          href={project.href}
+          class="transition hover:text-[var(--primary)]"
+          target={isExternal ? '_blank' : undefined}
+          rel={isExternal ? 'noopener noreferrer' : undefined}
+        >
+          {project.title}
+        </a>
+      </h3>
+      <p class="mt-1.5 text-sm font-semibold text-75">{project.tagline}</p>
+    </div>
+
+    <p class="text-sm leading-relaxed text-75">{project.summary}</p>
+
+    {
+      variant === 'full' && (
+        <ul class="grid gap-2 text-sm text-75">
+          {project.highlights.map((item) => (
+            <li class="flex items-start gap-2">
+              <Icon
+                name="material-symbols:check-circle-rounded"
+                class="mt-0.5 shrink-0 text-[1.05rem]"
+                style={`color: ${project.accent};`}
+              />
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    <div class="mt-auto flex flex-wrap gap-1.5 pt-2">
+      {
+        project.tech.map((item) => (
+          <span class="rounded-md border border-black/[0.05] bg-black/[0.03] px-2 py-1 text-[0.7rem] font-semibold text-50 dark:border-white/[0.06] dark:bg-white/[0.04]">
+            {item}
+          </span>
+        ))
+      }
+    </div>
+
+    <div class="flex items-center gap-1 text-sm font-bold text-[var(--primary)]">
+      <a
+        href={project.href}
+        target={isExternal ? '_blank' : undefined}
+        rel={isExternal ? 'noopener noreferrer' : undefined}
+        class="inline-flex items-center gap-1 transition hover:opacity-75"
+      >
+        {linkLabel}
+        <Icon
+          name={isExternal
+            ? 'material-symbols:arrow-outward-rounded'
+            : 'material-symbols:arrow-forward-rounded'}
+          class="text-[1.05rem]"
+        />
+      </a>
+    </div>
+  </div>
+</article>

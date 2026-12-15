@@ -1,0 +1,89 @@
+---
+import { Icon } from 'astro-icon/components'
+import { projects } from '../../data/projects'
+import { getSortedPosts } from '../../utils/content-utils'
+import { url } from '../../utils/url-utils'
+
+const publishedPosts = (await getSortedPosts()).filter((post) => post.data.draft !== true)
+const sdnCount = publishedPosts.filter((post) => post.data.category === '网络与安全').length
+const stats = [
+  { value: sdnCount, label: 'SDN 系列文章' },
+  { value: publishedPosts.length, label: '公开技术文章' },
+  { value: projects.length, label: '展示项目' },
+]
+---
+
+<section
+  class="card-base onload-animation relative mb-4 overflow-hidden border border-black/[0.04] px-6 py-7 md:px-9 md:py-10 dark:border-white/[0.05]"
+  aria-labelledby="showcase-title"
+>
+  <div
+    class="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full opacity-20 blur-3xl"
+    style="background: var(--primary);"
+    aria-hidden="true"
+  >
+  </div>
+  <div
+    class="pointer-events-none absolute -bottom-32 -left-24 h-64 w-64 rounded-full opacity-[0.08] blur-3xl"
+    style="background: var(--primary);"
+    aria-hidden="true"
+  >
+  </div>
+
+  <div class="relative">
+    <p class="flex items-center gap-2 text-[0.68rem] font-bold uppercase tracking-[0.22em] text-[var(--primary)]">
+      <span class="inline-block h-1.5 w-1.5 rounded-full bg-[var(--primary)]"></span>
+      Omertoso · Personal Showcase
+    </p>
+
+    <h1
+      id="showcase-title"
+      class="mt-4 max-w-2xl text-[2.1rem] font-bold leading-[1.22] tracking-tight text-90 md:text-[2.75rem]"
+    >
+      把系统讲清楚，<br class="hidden sm:block" />也把工具做出来。
+    </h1>
+
+    <p class="mt-4 max-w-2xl text-[0.97rem] leading-relaxed text-75 md:text-base">
+      我是 Omertoso。这里展示我做过的项目，也记录网络工程、系统基础设施与本地优先工具的学习和实践。
+    </p>
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <a
+        href={url('/projects/')}
+        class="btn-regular h-10 gap-2 rounded-xl px-4 text-sm font-bold active:scale-95"
+      >
+        查看项目
+        <Icon name="material-symbols:arrow-forward-rounded" class="text-[1.1rem]" />
+      </a>
+      <a
+        href={url('/archive/')}
+        class="btn-regular h-10 gap-2 rounded-xl px-4 text-sm font-bold active:scale-95"
+      >
+        浏览技术文章
+        <Icon name="material-symbols:article-rounded" class="text-[1.1rem]" />
+      </a>
+      <a
+        href="https://github.com/omertoso"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-plain h-10 gap-1 rounded-xl px-3 text-sm font-bold"
+      >
+        GitHub
+        <Icon name="material-symbols:arrow-outward-rounded" class="text-[1rem]" />
+      </a>
+    </div>
+
+    <dl class="mt-7 grid max-w-2xl grid-cols-3 gap-2 sm:gap-3">
+      {
+        stats.map((stat) => (
+          <div class="rounded-2xl border border-black/[0.05] bg-black/[0.025] px-3 py-3 md:px-4 dark:border-white/[0.06] dark:bg-white/[0.03]">
+            <dt class="order-2 text-[0.66rem] leading-tight text-50 md:text-xs">{stat.label}</dt>
+            <dd class="order-1 mb-0.5 text-xl font-bold leading-none text-90 md:text-2xl">
+              {stat.value}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </div>
+</section>

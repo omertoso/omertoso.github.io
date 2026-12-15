@@ -1,0 +1,52 @@
+---
+import { Icon } from 'astro-icon/components'
+import ProjectCard from '../components/showcase/ProjectCard.astro'
+import { projects } from '../data/projects'
+import MainGridLayout from '../layouts/MainGridLayout.astro'
+
+const description = 'Omertoso 的项目展示：LifeOS、py-nmap-tool 与网络与安全知识库。'
+---
+
+<MainGridLayout title="项目" description={description}>
+  <section class="card-base onload-animation relative mb-4 overflow-hidden px-6 py-7 md:px-9 md:py-9">
+    <div
+      class="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full opacity-15 blur-3xl"
+      style="background: var(--primary);"
+      aria-hidden="true"
+    >
+    </div>
+    <div class="relative">
+      <p class="text-[0.68rem] font-bold uppercase tracking-[0.22em] text-[var(--primary)]">
+        Selected work · {projects.length} projects
+      </p>
+      <h1 class="mt-3 text-3xl font-bold leading-tight text-90 md:text-4xl">项目</h1>
+      <p class="mt-3 max-w-2xl text-[0.97rem] leading-relaxed text-75">
+        做过的一些工具、系统与知识工程。每个项目都从一个具体问题出发：把复杂流程收进一个入口，或把散落的知识变成可检索、可分享的内容。
+      </p>
+      <a
+        href="https://github.com/omertoso"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-4 inline-flex items-center gap-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75"
+      >
+        在 GitHub 看更多
+        <Icon name="material-symbols:arrow-outward-rounded" class="text-[1.05rem]" />
+      </a>
+    </div>
+  </section>
+
+  <div class="grid gap-4">
+    {
+      projects.map((project, index) => (
+        <ProjectCard
+          project={project}
+          variant="full"
+          class="onload-animation"
+          style={`animation-delay: calc(var(--content-delay) + ${index * 70}ms);`}
+        />
+      ))
+    }
+  </div>
+
+  <p class="mt-5 text-center text-xs text-30">更多项目整理中 · 持续更新</p>
+</MainGridLayout>

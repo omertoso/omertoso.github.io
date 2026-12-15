@@ -1,10 +1,15 @@
 ---
 import type { GetStaticPaths } from 'astro'
+import { Icon } from 'astro-icon/components'
 import PostPage from '../components/PostPage.astro'
 import Pagination from '../components/control/Pagination.astro'
+import ProjectCard from '../components/showcase/ProjectCard.astro'
+import ShowcaseHero from '../components/showcase/ShowcaseHero.astro'
 import { PAGE_SIZE } from '../constants/constants'
+import { projects } from '../data/projects'
 import MainGridLayout from '../layouts/MainGridLayout.astro'
 import { getSortedPosts } from '../utils/content-utils'
+import { url } from '../utils/url-utils'
 
 export const getStaticPaths = (async ({ paginate }) => {
   const allBlogPosts = await getSortedPosts()
@@ -15,9 +20,50 @@ export const getStaticPaths = (async ({ paginate }) => {
 const { page } = Astro.props
 
 const len = page.data.length
+const isHomePage = page.currentPage === 1
+const featuredProjects = projects.filter((project) => project.featured !== false)
 ---
 
 <MainGridLayout>
+    {isHomePage && <ShowcaseHero />}
+
+    {isHomePage && (
+        <section class="mb-5" aria-labelledby="showcase-projects-heading">
+            <div class="mb-3 flex items-end justify-between gap-3 px-1">
+                <div>
+                    <p class="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-30">Selected work</p>
+                    <h2 id="showcase-projects-heading" class="mt-0.5 text-xl font-bold text-90">精选项目</h2>
+                </div>
+                <a href={url('/projects/')} class="inline-flex items-center gap-1 pb-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75">
+                    全部项目
+                    <Icon name="material-symbols:arrow-forward-rounded" class="text-[1.05rem]" />
+                </a>
+            </div>
+            <div class="grid gap-4 md:grid-cols-2">
+                {featuredProjects.map((project, index) => (
+                    <ProjectCard
+                        project={project}
+                        variant="compact"
+                        class:list={["onload-animation", index === featuredProjects.length - 1 && featuredProjects.length % 2 !== 0 ? "md:col-span-2" : ""]}
+                        style={`animation-delay: calc(var(--content-delay) + ${index * 70}ms);`}
+                    />
+                ))}
+            </div>
+        </section>
+    )}
+
+    {isHomePage && (
+        <div class="mb-3 flex items-end justify-between gap-3 px-1">
+            <div>
+                <p class="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-30">Latest writing</p>
+                <h2 class="mt-0.5 text-xl font-bold text-90">最新文章</h2>
+            </div>
+            <a href={url('/archive/')} class="pb-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75">
+                查看归档
+            </a>
+        </div>
+    )}
+
     <PostPage page={page}></PostPage>
     <Pagination class="mx-auto onload-animation" page={page} style=`animation-delay: calc(var(--content-delay) + ${(len)*50}ms)`></Pagination>
 </MainGridLayout>
