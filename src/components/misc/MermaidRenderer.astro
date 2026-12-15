@@ -1,0 +1,68 @@
+<style is:global>
+  .markdown-content .mermaid {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    text-align: center;
+  }
+
+  .markdown-content .mermaid svg {
+    height: auto;
+    max-width: 100%;
+  }
+</style>
+
+<script>
+  let hooked = false
+
+  async function renderMermaidDiagrams() {
+    const blocks = Array.from(
+      document.querySelectorAll('#post-container pre[data-language="mermaid"]'),
+    )
+    if (blocks.length === 0) return
+
+    // Replace Shiki's highlighted <pre> with plain Mermaid source before loading
+    // the (large) Mermaid parser on demand.
+    const nodes = blocks.map((pre) => {
+      const holder = document.createElement('div')
+      holder.className = 'mermaid'
+      holder.textContent = (pre.querySelector('code')?.textContent ?? pre.textContent ?? '').trim()
+      pre.replaceWith(holder)
+      return holder
+    })
+
+    try {
+      const loaded = await import('mermaid')
+      const mermaid = loaded.default ?? loaded
+      const isDark = document.documentElement.classList.contains('dark')
+
+      mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: isDark ? 'dark' : 'default',
+        fontFamily: 'inherit',
+        flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis' },
+        sequence: { useMaxWidth: true },
+      })
+      await mermaid.run({ nodes, suppressErrors: true })
+    } catch (error) {
+      console.error('[mermaid] diagram rendering failed', error)
+    }
+  }
+
+  const setupMermaid = () => {
+    if (hooked) return
+    hooked = true
+    window.swup.hooks.on('page:view', () => {
+      void renderMermaidDiagrams()
+    })
+    void renderMermaidDiagrams()
+  }
+
+  if (window.swup) {
+    setupMermaid()
+  } else {
+    document.addEventListener('swup:enable', setupMermaid, { once: true })
+  }
+</script>

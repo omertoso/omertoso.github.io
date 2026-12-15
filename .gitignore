@@ -20,6 +20,9 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
+# Obsidian workspace state (never publish)
+.obsidian/
+
 .vercel
 
 package-lock.json

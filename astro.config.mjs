@@ -21,7 +21,7 @@ import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "http://omertoso.top/",
+  site: "https://www.omertoso.top/",
   base: "/",
   trailingSlash: "always",
   integrations: [
