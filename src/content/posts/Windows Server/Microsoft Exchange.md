@@ -3,11 +3,14 @@ title: Microsoft Exchange 邮件服务
 published: 2024-12-22
 description: ''
 image: ''
-tags: [Exchange]
-category: Windows Server
-draft: false 
+tags:
+- 实战
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 lang: ''
 ---
+
 
 ## 什么是Microsoft Exchange
 

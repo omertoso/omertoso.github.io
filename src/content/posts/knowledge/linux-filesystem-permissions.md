@@ -1,14 +1,18 @@
 ---
-title: "Linux 文件系统与权限管理：FHS、chmod、用户组与 ACL"
+title: Linux 文件系统与权限管理：FHS、chmod、用户组与 ACL
 published: 2026-12-15
 updated: 2026-12-15
-description: "从 FHS 目录结构讲到 chmod、chown、用户组、umask、SUID 与 ACL，结合 demo 示例说明权限判断、路径排查与安全配置。"
-image: ""
-tags: ["Linux", "文件系统", "权限管理", "FHS", "运维"]
-category: "DevOps 与云原生"
+description: 从 FHS 目录结构讲到 chmod、chown、用户组、umask、SUID 与 ACL，结合 demo 示例说明权限判断、路径排查与安全配置。
+image: ''
+tags:
+- 入门
+- 实战
+category: DevOps 与云原生
+subcategory: Linux 系统
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Linux 上大量「服务起不来」「能读不能写」「SSH 拒绝私钥」的问题，最终都落在文件系统路径和权限位上。理解目录职责、权限位的判断顺序、属主与属组的继承规则，比背命令更重要。
 

@@ -3,11 +3,14 @@ title: Windows Server搭建WiFi无线802.1X认证
 published: 2024-12-22
 description: ''
 image: ''
-tags: [802.1X]
-category: Windows Server
-draft: false 
+tags:
+- 实战
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 lang: ''
 ---
+
 
 # 为什么需要Windows Server搭建WiFi无线802.1X认证
 

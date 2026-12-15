@@ -1,14 +1,18 @@
 ---
-title: "Prompt 工程入门：从结构化提示到 AI 工作流"
+title: Prompt 工程入门：从结构化提示到 AI 工作流
 published: 2026-12-15
 updated: 2026-12-15
-description: "梳理 Prompt 的基本结构、少样本、思维链、结构化输出、RAG 与 Agent 工作流，并给出分阶段练习路线。"
-image: ""
-tags: ["Prompt Engineering", "LLM", "AI 工作流", "RAG"]
-category: "DevOps 与云原生"
+description: 梳理 Prompt 的基本结构、少样本、思维链、结构化输出、RAG 与 Agent 工作流，并给出分阶段练习路线。
+image: ''
+tags:
+- 入门
+- 实战
+category: DevOps 与云原生
+subcategory: AI 与 Prompt
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Prompt 的作用是把任务需求写清楚：让模型知道扮演什么角色、要解决什么问题、有哪些背景和约束、输出成什么格式。把一条指令写好只是起点；再往前一步，是把提示词放进检索、工具调用和流程编排里，组成可复用的 AI 工作流。下面按“基础写法 → 结构化输出 → 工作流 → Agent”的顺序展开。
 

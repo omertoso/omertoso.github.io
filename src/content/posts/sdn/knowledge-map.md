@@ -1,14 +1,18 @@
 ---
-title: "知识地图"
+title: 知识地图
 published: 2026-12-15
 updated: 2026-12-15
-description: "用一张图看清「网络编程、SDN、网络攻防」三块知识如何咬合在一起。"
-image: ""
-tags: ["导读", "总览", "知识库", "入门"]
-category: "网络与安全"
+description: 用一张图看清「网络编程、SDN、网络攻防」三块知识如何咬合在一起。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用一张图看清「网络编程、SDN、网络攻防」三块知识如何咬合在一起。
 
 ## 三条主线

@@ -1,14 +1,17 @@
 ---
-title: "企业无线准入实施手册：从 PKI 到 RADIUS 的分阶段落地"
+title: 企业无线准入实施手册：从 PKI 到 RADIUS 的分阶段落地
 published: 2026-12-15
 updated: 2026-12-15
-description: "按准备、PKI、终端登记、准入服务、FreeRADIUS 与无线侧配置分阶段说明企业无线准入的实施要点和阶段验收。"
-image: ""
-tags: ["网络工程", "FreeRADIUS", "EAP-TLS", "PKI", "实施手册"]
-category: "网络工程"
+description: 按准备、PKI、终端登记、准入服务、FreeRADIUS 与无线侧配置分阶段说明企业无线准入的实施要点和阶段验收。
+image: ''
+tags:
+- 实战
+category: 网络工程
+subcategory: 企业无线准入
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 按阶段推进，每个阶段都以可验证的结果收口，再进入下一阶段。顺序不是随意的：先处理旧体系遗留的密钥风险，再建立新 PKI 和终端登记，之后接入准入服务与 FreeRADIUS，最后才迁移用户。下面给出每一步需要准备什么、配置哪些关键项，以及阶段验收应看什么。身份源平台和无线控制器在这里都按职责描述，具体界面与字段以实际产品文档为准。
 

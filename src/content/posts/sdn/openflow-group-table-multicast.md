@@ -1,14 +1,17 @@
 ---
-title: "OpenFlow 组表与多播选路"
+title: OpenFlow 组表与多播选路
 published: 2026-12-15
 updated: 2026-12-15
-description: "当一条流需要「发往多个地方」或「在多个出口之间选一个」时，用组表把动作集从流表里解耦出来，实现广播、负载分担与主备切换。"
-image: ""
-tags: ["SDN", "OpenFlow", "组表", "进阶"]
-category: "网络与安全"
+description: 当一条流需要「发往多个地方」或「在多个出口之间选一个」时，用组表把动作集从流表里解耦出来，实现广播、负载分担与主备切换。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：当一条流需要「发往多个地方」或「在多个出口之间选一个」时，用组表把动作集从流表里解耦出来，实现广播、负载分担与主备切换。
 
 ## 1. 为什么需要它

@@ -1,14 +1,17 @@
 ---
-title: "WBS 分解心法：从交付物出发，而不是从动作出发"
+title: WBS 分解心法：从交付物出发，而不是从动作出发
 published: 2026-12-15
 updated: 2026-12-15
-description: "用交付物清单、四步分解法和 MECE 校验搭建 WBS，并给出常见错误与合格检查清单。"
-image: ""
-tags: ["PMP", "项目管理", "WBS", "范围管理"]
-category: "项目管理"
+description: 用交付物清单、四步分解法和 MECE 校验搭建 WBS，并给出常见错误与合格检查清单。
+image: ''
+tags:
+- 实战
+category: 项目管理
+subcategory: 实战卡片
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 WBS 是最容易被误解的工具之一。它不是任务清单，而是**交付物分解树**：把项目最终要交出的东西逐层拆到可以分配、可以验收的工作包。分解时抓住“交什么”，后续的活动和进度才有稳固基础。
 

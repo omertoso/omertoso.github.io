@@ -3,10 +3,13 @@ title: AD（Active Directory）管理（0）
 published: 2024-12-12
 description: ''
 image: ''
-tags: [AD DS]
-category: Windows Server
-draft: false 
+tags:
+- 入门
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 ---
+
 
 :::tip
 Link

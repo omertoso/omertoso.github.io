@@ -1,0 +1,225 @@
+{
+  "categories": [
+    {
+      "slug": "network-security",
+      "name": "网络与安全",
+      "kicker": "NETWORK & SECURITY",
+      "description": "从数据包如何流动，到网络如何被控制与保护。",
+      "icon": "material-symbols:shield-lock-rounded",
+      "subcategories": [
+        {
+          "slug": "network-programming",
+          "name": "网络编程基础",
+          "description": "Socket、UDP/TCP、PyQt5、浏览器与抓包。"
+        },
+        {
+          "slug": "sdn",
+          "name": "软件定义网络",
+          "description": "OpenFlow、OVSDB、控制器、Overlay 与数据中心组网。"
+        },
+        {
+          "slug": "security",
+          "name": "网络攻击与防范",
+          "description": "侦察、嗅探、欺骗、防火墙、IDS 与 DDoS 防护。"
+        },
+        {
+          "slug": "guides",
+          "name": "导读与附录",
+          "description": "知识地图、学习路径、术语表与工具速查。"
+        }
+      ]
+    },
+    {
+      "slug": "network-engineering",
+      "name": "网络工程",
+      "kicker": "NETWORK ENGINEERING",
+      "description": "把需求变成点位、管线、设备和验收证据。",
+      "icon": "material-symbols:lan-rounded",
+      "subcategories": [
+        {
+          "slug": "elv",
+          "name": "弱电工程",
+          "description": "需求、设计、施工、验收与复盘的项目方法。"
+        },
+        {
+          "slug": "wireless-nac",
+          "name": "企业无线准入",
+          "description": "802.1X、EAP-TLS、PKI 与账号状态联动。"
+        }
+      ]
+    },
+    {
+      "slug": "devops-cloud-native",
+      "name": "DevOps 与云原生",
+      "kicker": "DEVOPS & CLOUD NATIVE",
+      "description": "从 Linux 与 Docker 到 CI/CD、Kubernetes、身份认证与 AI 基础设施。",
+      "icon": "material-symbols:terminal-rounded",
+      "subcategories": [
+        {
+          "slug": "docker",
+          "name": "容器与 Docker",
+          "description": "镜像、容器、网络命名空间与 Compose 实战。"
+        },
+        {
+          "slug": "linux",
+          "name": "Linux 系统",
+          "description": "文件系统、权限、进程与系统监控。"
+        },
+        {
+          "slug": "nginx",
+          "name": "Nginx",
+          "description": "配置、反向代理、HTTPS 与学习路线。"
+        },
+        {
+          "slug": "ci-cd",
+          "name": "CI/CD",
+          "description": "GitHub Actions、自托管 Runner 与流水线。"
+        },
+        {
+          "slug": "identity",
+          "name": "身份认证",
+          "description": "OAuth 2.0、OIDC 与 MFA 自托管。"
+        },
+        {
+          "slug": "kubernetes",
+          "name": "Kubernetes",
+          "description": "CKA 学习计划与 kubectl 命令。"
+        },
+        {
+          "slug": "python",
+          "name": "Python 自动化",
+          "description": "面向运维自动化的 Python 学习路径。"
+        },
+        {
+          "slug": "ai",
+          "name": "AI 与 Prompt",
+          "description": "分布式训练推理与 Prompt Engineering。"
+        },
+        {
+          "slug": "series",
+          "name": "系列导读",
+          "description": "DevOps 与云原生系列导读。"
+        }
+      ]
+    },
+    {
+      "slug": "systems-operations",
+      "name": "系统与运维",
+      "kicker": "SYSTEMS & OPERATIONS",
+      "description": "Windows Server、监控告警与智能家居等系统运维笔记。",
+      "icon": "material-symbols:computer-rounded",
+      "subcategories": [
+        {
+          "slug": "windows-server",
+          "name": "Windows Server",
+          "description": "AD DS、Exchange、LAPS、MDT、AppLocker 等实践。"
+        },
+        {
+          "slug": "monitoring",
+          "name": "监控与自动化",
+          "description": "Prometheus + Grafana、Zabbix 与 Ansible。"
+        },
+        {
+          "slug": "home-assistant",
+          "name": "Home Assistant",
+          "description": "在 Mac Mini 上安装 Home Assistant。"
+        }
+      ]
+    },
+    {
+      "slug": "software-development",
+      "name": "软件研发",
+      "kicker": "SOFTWARE DEVELOPMENT",
+      "description": "Web 开发框架与软件开发笔记。",
+      "icon": "material-symbols:code-rounded",
+      "subcategories": [
+        {
+          "slug": "django",
+          "name": "Django",
+          "description": "从安装、项目结构到模板与数据模型的入门。"
+        }
+      ]
+    },
+    {
+      "slug": "project-management",
+      "name": "项目管理",
+      "kicker": "PROJECT MANAGEMENT",
+      "description": "以项目的自然节奏组织 PMP 实战框架。",
+      "icon": "material-symbols:checklist-rounded",
+      "subcategories": [
+        {
+          "slug": "pmp-framework",
+          "name": "框架与阶段",
+          "description": "从模糊澄清到收尾沉淀的四阶段工作法。"
+        },
+        {
+          "slug": "pmp-templates",
+          "name": "模板",
+          "description": "章程、WBS、变更请求、周报等文档模板。"
+        },
+        {
+          "slug": "pmp-cards",
+          "name": "实战卡片",
+          "description": "EVM、干系人、会议议程与第一天清单。"
+        }
+      ]
+    },
+    {
+      "slug": "it-service-ops",
+      "name": "IT 服务与运维",
+      "kicker": "IT SERVICE & OPS",
+      "description": "IT 服务管理、岗位全景与职业成长。",
+      "icon": "material-symbols:support-agent-rounded",
+      "subcategories": [
+        {
+          "slug": "itil",
+          "name": "ITIL 4",
+          "description": "服务管理体系、34 项实践与角色分工。"
+        },
+        {
+          "slug": "it-ops-career",
+          "name": "IT Ops 与职业成长",
+          "description": "IT Ops / 桌面运维岗位全景与学习路线。"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "name": "入门",
+      "description": "从零建立概念框架的导读与基础文章。"
+    },
+    {
+      "name": "进阶",
+      "description": "需要一些前置知识的概念、机制与协议解析。"
+    },
+    {
+      "name": "实战",
+      "description": "可以跟着做的操作、实验与实施步骤。"
+    },
+    {
+      "name": "架构",
+      "description": "系统设计、模块关系与方案取舍。"
+    },
+    {
+      "name": "模板",
+      "description": "可以直接复用、改写和填写的文档模板。"
+    },
+    {
+      "name": "清单",
+      "description": "用于检查完整性、验收与落地的清单。"
+    },
+    {
+      "name": "排错",
+      "description": "常见故障的定位路径与排查方法。"
+    },
+    {
+      "name": "学习路线",
+      "description": "有顺序的学习计划、知识地图与路线图。"
+    },
+    {
+      "name": "参考",
+      "description": "术语、速查表、来源说明与延伸资料。"
+    }
+  ]
+}

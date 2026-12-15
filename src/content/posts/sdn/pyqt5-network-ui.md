@@ -1,14 +1,18 @@
 ---
-title: "PyQt5 网络应用界面开发"
+title: PyQt5 网络应用界面开发
 published: 2026-12-15
 updated: 2026-12-15
-description: "给 Socket 程序套上一个不卡的窗口，把阻塞的网络读写赶出 UI 线程，用信号安全地回到主线程刷新界面。"
-image: ""
-tags: ["网络编程", "PyQt5", "界面", "多线程", "进阶"]
-category: "网络与安全"
+description: 给 Socket 程序套上一个不卡的窗口，把阻塞的网络读写赶出 UI 线程，用信号安全地回到主线程刷新界面。
+image: ''
+tags:
+- 进阶
+- 实战
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：给 Socket 程序套上一个不卡的窗口，把阻塞的网络读写赶出 UI 线程，用信号安全地回到主线程刷新界面。
 
 ## 1. 为什么需要它

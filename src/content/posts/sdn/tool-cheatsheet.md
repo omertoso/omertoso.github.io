@@ -1,14 +1,17 @@
 ---
-title: "工具速查表"
+title: 工具速查表
 published: 2026-12-15
 updated: 2026-12-15
-description: "把散落在各篇文章里的命令集中到一页，按「我要做什么」检索。"
-image: ""
-tags: ["附录", "知识库", "入门"]
-category: "网络与安全"
+description: 把散落在各篇文章里的命令集中到一页，按「我要做什么」检索。
+image: ''
+tags:
+- 参考
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把散落在各篇文章里的命令集中到一页，按「我要做什么」检索。
 
 ## 1. 连通性与端口

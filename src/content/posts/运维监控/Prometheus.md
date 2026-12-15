@@ -2,12 +2,15 @@
 title: Prometheus + Grafana
 published: 2024-12-24
 description: ''
-image: './Prometheus.png'
-tags: ['Prometheus']
-category: '运维监控'
-draft: false 
+image: ./Prometheus.png
+tags:
+- 实战
+category: 系统与运维
+subcategory: 监控与自动化
+draft: false
 lang: ''
 ---
+
 
 # Prometheus
 

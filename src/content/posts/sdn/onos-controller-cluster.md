@@ -1,14 +1,17 @@
 ---
-title: "ONOS 控制器与集群"
+title: ONOS 控制器与集群
 published: 2026-12-15
 updated: 2026-12-15
-description: "讲清面向运营商的控制器如何用「分布式核心 + Intent 抽象」把逻辑集中的控制面做成物理上的多机集群。"
-image: ""
-tags: ["SDN", "控制器", "ONOS", "实战"]
-category: "网络与安全"
+description: 讲清面向运营商的控制器如何用「分布式核心 + Intent 抽象」把逻辑集中的控制面做成物理上的多机集群。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：讲清面向运营商的控制器如何用「分布式核心 + Intent 抽象」把逻辑集中的控制面做成物理上的多机集群。
 
 ## 1. 为什么需要它

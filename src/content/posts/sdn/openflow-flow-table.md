@@ -1,14 +1,17 @@
 ---
-title: "OpenFlow 流表与匹配动作"
+title: OpenFlow 流表与匹配动作
 published: 2026-12-15
 updated: 2026-12-15
-description: "把「什么样的包、按什么优先级、执行哪些动作」写成一张可编程的表，让交换机从协议执行者变成规则执行者。"
-image: ""
-tags: ["SDN", "OpenFlow", "流表", "进阶"]
-category: "网络与安全"
+description: 把「什么样的包、按什么优先级、执行哪些动作」写成一张可编程的表，让交换机从协议执行者变成规则执行者。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把「什么样的包、按什么优先级、执行哪些动作」写成一张可编程的表，让交换机从协议执行者变成规则执行者。
 
 ## 1. 为什么需要它

@@ -1,14 +1,17 @@
 ---
-title: "EVM 挣值分析速查：读懂 PV、EV、AC 与 SPI、CPI"
+title: EVM 挣值分析速查：读懂 PV、EV、AC 与 SPI、CPI
 published: 2026-12-15
 updated: 2026-12-15
-description: "一张速查表串起 EVM 的三大核心值、四个偏差指标、预测公式、行动阈值与常见误区。"
-image: ""
-tags: ["PMP", "项目管理", "EVM", "挣值分析"]
-category: "项目管理"
+description: 一张速查表串起 EVM 的三大核心值、四个偏差指标、预测公式、行动阈值与常见误区。
+image: ''
+tags:
+- 参考
+category: 项目管理
+subcategory: 实战卡片
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 EVM 不是财务作业，而是一套尽早发现项目偏离轨道的预警系统。它把“计划完成多少、实际完成了多少、实际花了多少”放到同一套口径下比较，帮助项目经理判断进度和成本是否走在计划上。
 

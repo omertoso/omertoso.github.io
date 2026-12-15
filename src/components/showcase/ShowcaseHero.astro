@@ -1,13 +1,13 @@
 ---
 import { Icon } from 'astro-icon/components'
 import { projects } from '../../data/projects'
+import { knowledgeTaxonomy } from '../../data/knowledge-taxonomy'
 import { getSortedPosts } from '../../utils/content-utils'
 import { url } from '../../utils/url-utils'
 
 const publishedPosts = (await getSortedPosts()).filter((post) => post.data.draft !== true)
-const sdnCount = publishedPosts.filter((post) => post.data.category === '网络与安全').length
 const stats = [
-  { value: sdnCount, label: 'SDN 系列文章' },
+  { value: knowledgeTaxonomy.length, label: '知识领域' },
   { value: publishedPosts.length, label: '公开技术文章' },
   { value: projects.length, label: '展示项目' },
 ]

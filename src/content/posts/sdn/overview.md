@@ -1,14 +1,18 @@
 ---
-title: "网络编程 · SDN · 网络攻防知识库总览"
+title: 网络编程 · SDN · 网络攻防知识库总览
 published: 2026-12-15
 updated: 2026-12-15
-description: "把一组大学网络实验，重写成任何人都能独立阅读、按知识点检索的技术知识库。"
-image: ""
-tags: ["总览", "知识库", "入门"]
-category: "网络与安全"
+description: 把一组大学网络实验，重写成任何人都能独立阅读、按知识点检索的技术知识库。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把一组大学网络实验，重写成任何人都能独立阅读、按知识点检索的技术知识库。
 
 ## 这套知识库解决什么问题

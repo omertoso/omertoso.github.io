@@ -1,14 +1,17 @@
 ---
-title: "SDN 安全 · DDoS 检测与清洗"
+title: SDN 安全 · DDoS 检测与清洗
 published: 2026-12-15
 updated: 2026-12-15
-description: "让边界交换机把流量样本送出来，检测引擎算出异常，控制器随即下发限速或丢弃流表——把「发现」和「处置」缩到秒级。"
-image: ""
-tags: ["SDN", "网络安全", "DDoS", "实战"]
-category: "网络与安全"
+description: 让边界交换机把流量样本送出来，检测引擎算出异常，控制器随即下发限速或丢弃流表——把「发现」和「处置」缩到秒级。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：让边界交换机把流量样本送出来，检测引擎算出异常，控制器随即下发限速或丢弃流表——把「发现」和「处置」缩到秒级。
 
 ## 1. 为什么需要它

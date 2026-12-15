@@ -2,6 +2,7 @@ import { getCollection } from 'astro:content'
 import type { BlogPostData } from '@/types/config'
 import I18nKey from '@i18n/i18nKey'
 import { i18n } from '@i18n/translation'
+import { knowledgeTaxonomy, tagOrder } from '../data/knowledge-taxonomy'
 
 export async function getSortedPosts(): Promise<
   { body: string, data: BlogPostData; slug: string }[]
@@ -50,7 +51,8 @@ export async function getTagList(): Promise<Tag[]> {
 
   // sort tags
   const keys: string[] = Object.keys(countMap).sort((a, b) => {
-    return a.toLowerCase().localeCompare(b.toLowerCase())
+    const orderDiff = (tagOrder.get(a) ?? 999) - (tagOrder.get(b) ?? 999)
+    return orderDiff !== 0 ? orderDiff : a.toLowerCase().localeCompare(b.toLowerCase())
   })
 
   return keys.map(key => ({ name: key, count: countMap[key] }))
@@ -77,8 +79,10 @@ export async function getCategoryList(): Promise<Category[]> {
       : 1
   })
 
+  const categoryOrder = new Map(knowledgeTaxonomy.map((item, index) => [item.name, index]))
   const lst = Object.keys(count).sort((a, b) => {
-    return a.toLowerCase().localeCompare(b.toLowerCase())
+    const orderDiff = (categoryOrder.get(a) ?? 999) - (categoryOrder.get(b) ?? 999)
+    return orderDiff !== 0 ? orderDiff : a.toLowerCase().localeCompare(b.toLowerCase())
   })
 
   const ret: Category[] = []

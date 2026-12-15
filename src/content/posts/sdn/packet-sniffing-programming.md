@@ -1,14 +1,18 @@
 ---
-title: "网络嗅探与抓包编程"
+title: 网络嗅探与抓包编程
 published: 2026-12-15
 updated: 2026-12-15
-description: "绕过协议栈直接从网卡取帧，用 BPF 只留下关心的流量，再把链路层到传输层的字节按偏移解析出来。"
-image: ""
-tags: ["网络编程", "嗅探", "抓包", "pcap", "进阶"]
-category: "网络与安全"
+description: 绕过协议栈直接从网卡取帧，用 BPF 只留下关心的流量，再把链路层到传输层的字节按偏移解析出来。
+image: ''
+tags:
+- 进阶
+- 实战
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：绕过协议栈直接从网卡取帧，用 BPF 只留下关心的流量，再把链路层到传输层的字节按偏移解析出来。
 
 ## 1. 为什么需要它

@@ -1,14 +1,17 @@
 ---
-title: "OpenFlow 消息体系与交互流程"
+title: OpenFlow 消息体系与交互流程
 published: 2026-12-15
 updated: 2026-12-15
-description: "把「控制器和交换机之间到底说了什么话」按时间顺序讲清楚，让抓包里的每一条 OpenFlow 报文都能对上号。"
-image: ""
-tags: ["SDN", "OpenFlow", "协议", "进阶"]
-category: "网络与安全"
+description: 把「控制器和交换机之间到底说了什么话」按时间顺序讲清楚，让抓包里的每一条 OpenFlow 报文都能对上号。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把「控制器和交换机之间到底说了什么话」按时间顺序讲清楚，让抓包里的每一条 OpenFlow 报文都能对上号。
 
 ## 1. 为什么需要它

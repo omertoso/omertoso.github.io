@@ -1,14 +1,18 @@
 ---
-title: "网络编程导读"
+title: 网络编程导读
 published: 2026-12-15
 updated: 2026-12-15
-description: "从「会写代码」到「知道数据包在系统里怎么走」，这 6 篇是一条最短路径。"
-image: ""
-tags: ["导读", "网络编程", "入门"]
-category: "网络与安全"
+description: 从「会写代码」到「知道数据包在系统里怎么走」，这 6 篇是一条最短路径。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：从「会写代码」到「知道数据包在系统里怎么走」，这 6 篇是一条最短路径。
 
 ## 这个领域在讲什么

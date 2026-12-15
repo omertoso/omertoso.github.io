@@ -1,14 +1,18 @@
 ---
-title: "CKA 三周备考计划与 kubectl 命令清单"
+title: CKA 三周备考计划与 kubectl 命令清单
 published: 2026-12-15
 updated: 2026-12-15
-description: "CKA 三周备考安排：学习循环、20 天节奏、kubectl 高频命令与排错练习，并提醒以官方考纲为准。"
-image: ""
-tags: ["Kubernetes", "CKA", "kubectl", "学习计划"]
-category: "DevOps 与云原生"
+description: CKA 三周备考安排：学习循环、20 天节奏、kubectl 高频命令与排错练习，并提醒以官方考纲为准。
+image: ''
+tags:
+- 实战
+- 学习路线
+category: DevOps 与云原生
+subcategory: Kubernetes
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 CKA（Certified Kubernetes Administrator）是一项偏重实际操作的 Kubernetes 认证。下面是一份三周、约 65 小时的备考安排和配套的 kubectl 练习清单。它是一份学习计划，不是考试承诺：考试范围、题型、时长、允许使用的资料与 Kubernetes 版本，应以官方考纲和考试说明为准，备考开始时建议核对最新版本。
 

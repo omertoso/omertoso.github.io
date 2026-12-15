@@ -1,14 +1,17 @@
 ---
-title: "用 Docker Compose 搭建 FastAPI + PostgreSQL + Redis 的 Todo API"
+title: 用 Docker Compose 搭建 FastAPI + PostgreSQL + Redis 的 Todo API
 published: 2026-12-15
 updated: 2026-12-15
-description: "从 FastAPI 单容器起步，逐步加入 PostgreSQL、Redis、Nginx 和健康检查，完成一个可复现的 Compose 多容器应用。"
-image: ""
-tags: ["Docker", "Docker Compose", "FastAPI", "PostgreSQL", "Redis", "Nginx"]
-category: "DevOps 与云原生"
+description: 从 FastAPI 单容器起步，逐步加入 PostgreSQL、Redis、Nginx 和健康检查，完成一个可复现的 Compose 多容器应用。
+image: ''
+tags:
+- 实战
+category: DevOps 与云原生
+subcategory: 容器与 Docker
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Docker 学到 Compose 时，单看命令很容易，难的是让一组服务互相找到、让数据活得比容器长、让启动顺序不出错。这个练习用一个 Todo API 串起这条路线：从 FastAPI 单容器开始，逐步接入 PostgreSQL 和 Redis，用 Volume 持久化，最后加上 Nginx 反向代理与健康检查。
 

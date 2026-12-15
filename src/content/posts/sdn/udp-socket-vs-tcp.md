@@ -1,14 +1,17 @@
 ---
-title: "UDP Socket 编程与 TCP 对比"
+title: UDP Socket 编程与 TCP 对比
 published: 2026-12-15
 updated: 2026-12-15
-description: "用「一次发送就是一个完整报文」的数据报模型把数据直接甩出去，把可靠性、顺序和重传的决定权交回应用层。"
-image: ""
-tags: ["网络编程", "Socket", "UDP", "入门"]
-category: "网络与安全"
+description: 用「一次发送就是一个完整报文」的数据报模型把数据直接甩出去，把可靠性、顺序和重传的决定权交回应用层。
+image: ''
+tags:
+- 入门
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用「一次发送就是一个完整报文」的数据报模型把数据直接甩出去，把可靠性、顺序和重传的决定权交回应用层。
 
 ## 1. 为什么需要它

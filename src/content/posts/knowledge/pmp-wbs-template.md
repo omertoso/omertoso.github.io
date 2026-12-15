@@ -1,14 +1,17 @@
 ---
-title: "WBS 字典模板：为每个工作包补齐责任、工期与验收标准"
+title: WBS 字典模板：为每个工作包补齐责任、工期与验收标准
 published: 2026-12-15
 updated: 2026-12-15
-description: "一份可直接复制的 WBS 词典模板，包含版本记录、工作包字段、填写示例与 WBS 结构参考。"
-image: ""
-tags: ["PMP", "项目管理", "WBS", "模板"]
-category: "项目管理"
+description: 一份可直接复制的 WBS 词典模板，包含版本记录、工作包字段、填写示例与 WBS 结构参考。
+image: ''
+tags:
+- 模板
+category: 项目管理
+subcategory: 模板
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 WBS 图（树状图）通常用工具绘制，WBS 词典则作为补充，描述每个节点的细节。它适合在定义范围的阶段使用：先按交付物把树拆出来，再为最底层工作包补齐负责人、工期、前置条件与验收标准。填写思路可配合[WBS 分解心法](/posts/knowledge/pmp-wbs-principles/)一起使用。
 

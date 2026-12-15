@@ -1,14 +1,17 @@
 ---
-title: "术语表"
+title: 术语表
 published: 2026-12-15
 updated: 2026-12-15
-description: "把三个领域里最容易混淆的名词放在一张表里，随时可查。"
-image: ""
-tags: ["附录", "知识库", "入门"]
-category: "网络与安全"
+description: 把三个领域里最容易混淆的名词放在一张表里，随时可查。
+image: ''
+tags:
+- 参考
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把三个领域里最容易混淆的名词放在一张表里，随时可查。
 
 ## 1. 网络与编程基础

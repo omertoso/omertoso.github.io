@@ -1,0 +1,67 @@
+---
+import { Icon } from 'astro-icon/components'
+import ArchivePanel from '@components/ArchivePanel.astro'
+import PageHero from '@components/common/PageHero.astro'
+import SectionHeading from '@components/common/SectionHeading.astro'
+import MainGridLayout from '@layouts/MainGridLayout.astro'
+import { getLibraryTree, type LibraryCategory } from '@utils/library-utils'
+
+export async function getStaticPaths() {
+  const categories = await getLibraryTree()
+  return categories.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }))
+}
+
+const { category } = Astro.props as { category: LibraryCategory }
+const pageDescription = `${category.name}：${category.description}`
+---
+
+<MainGridLayout title={`${category.name} · 知识库`} description={pageDescription}>
+  <PageHero
+    eyebrow={category.kicker}
+    title={category.name}
+    description={category.description}
+    count={category.count}
+    countLabel="篇文章"
+    icon={category.icon}
+    crumbs={[
+      { label: '知识库', href: '/library/' },
+      { label: category.name },
+    ]}
+  />
+
+  <section class="mb-5">
+    <SectionHeading eyebrow="Topics" title="主题" />
+    <div class="grid gap-3 sm:grid-cols-2">
+      {
+        category.subcategories.map((subcategory) => (
+          <a
+            href={subcategory.href}
+            class="card-base group flex flex-col border border-black/[0.05] p-4 transition hover:border-[var(--primary)]/25 md:p-5 dark:border-white/[0.07]"
+          >
+            <div class="flex items-center justify-between gap-3">
+              <h3 class="text-lg font-bold text-90 transition group-hover:text-[var(--primary)]">
+                {subcategory.name}
+              </h3>
+              <span class="shrink-0 rounded-full bg-black/[0.04] px-2.5 py-1 text-xs font-bold text-50 dark:bg-white/[0.06]">
+                {subcategory.count} 篇
+              </span>
+            </div>
+            <p class="mt-1.5 text-sm leading-relaxed text-75">{subcategory.description}</p>
+            <span class="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[var(--primary)]">
+              进入主题
+              <Icon name="material-symbols:arrow-forward-rounded" class="text-[1rem]" />
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section>
+    <SectionHeading eyebrow="All articles" title={`${category.name} · 全部文章`} />
+    <ArchivePanel categories={[category.name]} class="mb-4" />
+  </section>
+</MainGridLayout>

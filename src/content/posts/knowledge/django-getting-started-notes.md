@@ -1,14 +1,18 @@
 ---
-title: "Django 入门：从安装、项目结构到模板与数据模型"
+title: Django 入门：从安装、项目结构到模板与数据模型
 published: 2026-12-15
 updated: 2026-12-15
-description: "Django 入门整理：安装与项目结构、app 注册、URL 与视图、模板、静态文件、迁移和常用扩展。"
-image: ""
-tags: ["Django", "Python", "Web 开发", "入门"]
-category: "软件研发"
+description: Django 入门整理：安装与项目结构、app 注册、URL 与视图、模板、静态文件、迁移和常用扩展。
+image: ''
+tags:
+- 入门
+- 实战
+category: 软件研发
+subcategory: Django
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Django 是一个用 Python 编写的 Web 框架。本文从安装和创建项目开始，顺着“项目 → 应用 → 路由 → 视图 → 模板 → 数据模型”的顺序，把入门阶段常用的结构、配置和命令整理在一起。
 

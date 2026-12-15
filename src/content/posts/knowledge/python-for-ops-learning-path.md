@@ -1,14 +1,17 @@
 ---
-title: "运维学 Python：核心场景、模块清单与学习路径"
+title: 运维学 Python：核心场景、模块清单与学习路径
 published: 2026-12-15
 updated: 2026-12-15
-description: "面向运维场景的 Python 学习清单：常用标准库与第三方模块、四阶段实战路线和可直接参考的书目。"
-image: ""
-tags: ["Python", "DevOps", "运维自动化", "学习路径"]
-category: "DevOps 与云原生"
+description: 面向运维场景的 Python 学习清单：常用标准库与第三方模块、四阶段实战路线和可直接参考的书目。
+image: ''
+tags:
+- 学习路线
+category: DevOps 与云原生
+subcategory: Python 自动化
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 在 DevOps 的日常工作里，Python 更像一把“运维军刀”：把重复操作写成脚本，把 API、命令行和配置文件串起来。入门时不必先追求 Web 框架、异步编程或机器学习，先围绕高频场景把基础打牢，再按需扩展。本文整理运维场景的学习清单、四阶段练习路线和一份精简书单，也可以配合[Python 到 DevOps 的 90 天学习计划](/posts/knowledge/python-to-devops-90-days/) 一起使用。
 

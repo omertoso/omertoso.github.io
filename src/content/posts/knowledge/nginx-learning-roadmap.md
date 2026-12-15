@@ -1,14 +1,18 @@
 ---
-title: "Nginx 学习路线：从请求流程到生产排错的八个阶段"
+title: Nginx 学习路线：从请求流程到生产排错的八个阶段
 published: 2026-12-15
 updated: 2026-12-15
-description: "按八个阶段规划 Nginx 学习路径，覆盖配置结构、反向代理、负载均衡、HTTPS、生产优化、排错与 Docker 部署，并给出验收方式。"
-image: ""
-tags: ["Nginx", "学习路线", "反向代理", "Web 运维", "DevOps"]
-category: "DevOps 与云原生"
+description: 按八个阶段规划 Nginx 学习路径，覆盖配置结构、反向代理、负载均衡、HTTPS、生产优化、排错与 Docker 部署，并给出验收方式。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: DevOps 与云原生
+subcategory: Nginx
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Nginx 的知识点很容易学成「指令清单」：会写 `proxy_pass`，却说不清请求经过哪些阶段；遇到 502，只能先重启试试。更有效的方式是按阶段建立一条链路：先理解请求如何进入 Nginx，再依次掌握配置、反向代理、负载均衡、HTTPS、生产优化、排错和容器化部署。
 

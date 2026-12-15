@@ -1,14 +1,17 @@
 ---
-title: "SDN 高可用 · 灾备与虚拟 IP 引流"
+title: SDN 高可用 · 灾备与虚拟 IP 引流
 published: 2026-12-15
 updated: 2026-12-15
-description: "把「主挂了切备」这件事从主机上的守护进程搬进交换机，用组表的 watch_port 在数据面完成亚秒级切换。"
-image: ""
-tags: ["SDN", "高可用", "灾备", "实战"]
-category: "网络与安全"
+description: 把「主挂了切备」这件事从主机上的守护进程搬进交换机，用组表的 watch_port 在数据面完成亚秒级切换。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把「主挂了切备」这件事从主机上的守护进程搬进交换机，用组表的 `watch_port` 在数据面完成亚秒级切换。
 
 ## 1. 为什么需要它

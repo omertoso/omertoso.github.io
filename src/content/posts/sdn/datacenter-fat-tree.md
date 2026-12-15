@@ -1,14 +1,17 @@
 ---
-title: "数据中心 Fat-Tree 组网与性能测试"
+title: 数据中心 Fat-Tree 组网与性能测试
 published: 2026-12-15
 updated: 2026-12-15
-description: "用「每一层都全互联」的拓扑把数据中心从单路径树改成多路径网，再用 iperf 量出它到底快在哪、慢在哪。"
-image: ""
-tags: ["SDN", "数据中心", "性能测试", "实战"]
-category: "网络与安全"
+description: 用「每一层都全互联」的拓扑把数据中心从单路径树改成多路径网，再用 iperf 量出它到底快在哪、慢在哪。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用「每一层都全互联」的拓扑把数据中心从单路径树改成多路径网，再用 `iperf` 量出它到底快在哪、慢在哪。
 
 ## 1. 为什么需要它

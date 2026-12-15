@@ -1,14 +1,17 @@
 ---
-title: "IDS-IPS 与 Snort"
+title: IDS-IPS 与 Snort
 published: 2026-12-15
 updated: 2026-12-15
-description: "防火墙只看「连不连得上」，IDS/IPS 补上「连上之后在干什么」——本文讲清两者的分工、Snort 的规则写法与部署调优，让告警从噪音变成证据。"
-image: ""
-tags: ["网络安全", "IDS", "IPS", "Snort", "实战"]
-category: "网络与安全"
+description: 防火墙只看「连不连得上」，IDS/IPS 补上「连上之后在干什么」——本文讲清两者的分工、Snort 的规则写法与部署调优，让告警从噪音变成证据。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 网络攻击与防范
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：防火墙只看「连不连得上」，IDS/IPS 补上「连上之后在干什么」——本文讲清两者的分工、Snort 的规则写法与部署调优，让告警从噪音变成证据。
 
 > **授权范围**：本文的抓包、规则测试与阻断动作，只能在自有或已获书面授权的网络中进行。旁路流量可能包含他人通信内容，采集前必须明确目的、范围与保留期限；串联阻断会直接影响业务，必须在维护窗口内小流量验证。

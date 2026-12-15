@@ -3,11 +3,13 @@ title: PowerShell 常用命令
 published: 2024-12-22
 description: ''
 image: ''
-tags: [PowerShell]
-category: Windows Server
-draft: false 
-
+tags:
+- 参考
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 ---
+
 
 | **功能分类**       | **命令**                  | **用途**                     | **示例**                                                     |
 | ------------------ | ------------------------- | ---------------------------- | ------------------------------------------------------------ |

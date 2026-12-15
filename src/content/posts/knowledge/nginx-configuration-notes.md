@@ -1,14 +1,18 @@
 ---
-title: "Nginx 配置笔记：虚拟主机、反向代理、HTTPS 与排错"
+title: Nginx 配置笔记：虚拟主机、反向代理、HTTPS 与排错
 published: 2026-12-15
 updated: 2026-12-15
-description: "整理 Nginx 常用配置：虚拟主机、location、反向代理、WebSocket、负载均衡与 HTTPS，并附 502/504 等排错方法。"
-image: ""
-tags: ["Nginx", "反向代理", "HTTPS", "配置", "排错"]
-category: "DevOps 与云原生"
+description: 整理 Nginx 常用配置：虚拟主机、location、反向代理、WebSocket、负载均衡与 HTTPS，并附 502/504 等排错方法。
+image: ''
+tags:
+- 实战
+- 排错
+category: DevOps 与云原生
+subcategory: Nginx
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 这份笔记面向已经能启动 Nginx 的读者，按「能照做」的方式整理高频配置：静态站点与虚拟主机、location 匹配、反向代理、WebSocket、负载均衡、HTTPS，以及生产环境常见项和排错方法。所有域名统一使用 `example.com` 的子域，示例 IP 为文档地址；路径、证书和上游地址要按你的环境替换。学习顺序和阶段目标见 [Nginx 学习路线](/posts/knowledge/nginx-learning-roadmap/)。
 

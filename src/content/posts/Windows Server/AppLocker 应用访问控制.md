@@ -3,11 +3,14 @@ title: AppLocker 应用访问控制
 published: 2024-12-23
 description: ''
 image: ''
-tags: [AppLocker]
-category: Windows Server
-draft: false 
+tags:
+- 实战
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 lang: ''
 ---
+
 
 **AppLocker** 是 Windows 提供的一项应用程序控制功能，用于限制和管理企业环境中哪些应用程序可以在计算机上运行。通过配置 AppLocker，企业可以防止未经授权的软件运行，从而提高 IT 环境的安全性。以下是如何在企业中部署和配置 AppLocker 的步骤：
 

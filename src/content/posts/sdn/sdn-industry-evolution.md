@@ -1,14 +1,17 @@
 ---
-title: "SDN 产业应用与演进"
+title: SDN 产业应用与演进
 published: 2026-12-15
 updated: 2026-12-15
-description: "把「控制器 + 流表」的简化模型放回运营商的真实网络，看清 SDN 在哪些场景真的省钱、在哪些场景只是概念。"
-image: ""
-tags: ["SDN", "产业", "演进", "进阶"]
-category: "网络与安全"
+description: 把「控制器 + 流表」的简化模型放回运营商的真实网络，看清 SDN 在哪些场景真的省钱、在哪些场景只是概念。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把「控制器 + 流表」的简化模型放回运营商的真实网络，看清 SDN 在哪些场景真的省钱、在哪些场景只是概念。
 
 ## 1. 为什么需要它

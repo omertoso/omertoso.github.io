@@ -1,0 +1,62 @@
+---
+import { Icon } from 'astro-icon/components'
+import type { LibraryCategory } from '../../utils/library-utils'
+
+interface Props {
+  category: LibraryCategory
+}
+
+const { category } = Astro.props
+---
+
+<article class="card-base group flex h-full flex-col overflow-hidden border border-black/[0.05] dark:border-white/[0.07]">
+  <div class="p-5 md:p-6">
+    <div class="flex items-start gap-3">
+      <span
+        class="flex size-11 shrink-0 items-center justify-center rounded-2xl text-[var(--primary)]"
+        style="background: color-mix(in srgb, var(--primary) 12%, transparent);"
+      >
+        <Icon name={category.icon} class="text-[1.6rem]" />
+      </span>
+      <div class="min-w-0 flex-1">
+        <p class="text-[0.63rem] font-bold uppercase tracking-[0.18em] text-30">
+          {category.kicker}
+        </p>
+        <h3 class="mt-0.5 text-lg font-bold leading-tight text-90">
+          <a href={category.href} class="transition hover:text-[var(--primary)]">
+            {category.name}
+          </a>
+        </h3>
+      </div>
+      <span class="shrink-0 rounded-full bg-black/[0.04] px-2.5 py-1 text-xs font-bold text-50 dark:bg-white/[0.06]">
+        {category.count} 篇
+      </span>
+    </div>
+    <p class="mt-3 text-sm leading-relaxed text-75">{category.description}</p>
+  </div>
+
+  <div class="mt-auto border-t border-dashed border-black/[0.07] px-5 py-3 md:px-6 dark:border-white/[0.08]">
+    <ul class="grid gap-1 sm:grid-cols-2">
+      {
+        category.subcategories.map((subcategory) => (
+          <li>
+            <a
+              href={subcategory.href}
+              class="flex h-9 items-center justify-between gap-2 rounded-lg px-2 text-sm text-75 transition hover:bg-[var(--btn-plain-bg-hover)] hover:text-[var(--primary)]"
+            >
+              <span class="min-w-0 truncate">{subcategory.name}</span>
+              <span class="text-xs text-30">{subcategory.count}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <a
+      href={category.href}
+      class="mt-2 inline-flex items-center gap-1 text-xs font-bold text-[var(--primary)] transition hover:opacity-75"
+    >
+      浏览该领域全部文章
+      <Icon name="material-symbols:arrow-forward-rounded" class="text-[1rem]" />
+    </a>
+  </div>
+</article>

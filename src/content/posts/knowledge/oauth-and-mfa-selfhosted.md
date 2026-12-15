@@ -1,14 +1,18 @@
 ---
-title: "自托管 OAuth 2.0 / OIDC 与 MFA：方案对比与 Authentik 实践"
+title: 自托管 OAuth 2.0 / OIDC 与 MFA：方案对比与 Authentik 实践
 published: 2026-12-15
 updated: 2026-12-15
-description: "对比 Authentik、Keycloak、Authelia 与 ORY 生态，梳理自托管身份认证的架构、MFA 策略、代理集成与安全加固清单。"
-image: ""
-tags: ["OAuth", "OIDC", "MFA", "Authentik", "自托管"]
-category: "DevOps 与云原生"
+description: 对比 Authentik、Keycloak、Authelia 与 ORY 生态，梳理自托管身份认证的架构、MFA 策略、代理集成与安全加固清单。
+image: ''
+tags:
+- 实战
+- 架构
+category: DevOps 与云原生
+subcategory: 身份认证
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 自部署服务一多，账号体系往往先失控：每个应用各有一套密码和会话，有的开了 MFA，有的只靠一层 HTTP Basic。把认证集中到一个身份提供者（Identity Provider，IdP），应用只负责业务和授权，这是自托管 OAuth 2.0 / OIDC 方案的核心思路。本文先对比四个常见开源方案，再以 Authentik 为主线说明架构、MFA 策略、反向代理集成和安全加固。
 

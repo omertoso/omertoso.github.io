@@ -1,14 +1,18 @@
 ---
-title: "学习路径"
+title: 学习路径
 published: 2026-12-15
 updated: 2026-12-15
-description: "给出三条经过排序的阅读路线，避免「每篇都看得懂，合起来不会用」。"
-image: ""
-tags: ["导读", "知识库", "入门"]
-category: "网络与安全"
+description: 给出三条经过排序的阅读路线，避免「每篇都看得懂，合起来不会用」。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：给出三条经过排序的阅读路线，避免「每篇都看得懂，合起来不会用」。
 
 ## 路线一：网络编程入门（约 12~16 小时）

@@ -1,14 +1,17 @@
 ---
-title: "SDN 负载均衡与流量工程"
+title: SDN 负载均衡与流量工程
 published: 2026-12-15
 updated: 2026-12-15
-description: "用一条流表把访问 VIP 的请求交给组表，再由组表按权重把连接分给多台后端，顺便让链路权值跟着负载动起来。"
-image: ""
-tags: ["SDN", "负载均衡", "流量工程", "实战"]
-category: "网络与安全"
+description: 用一条流表把访问 VIP 的请求交给组表，再由组表按权重把连接分给多台后端，顺便让链路权值跟着负载动起来。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用一条流表把访问 VIP 的请求交给组表，再由组表按权重把连接分给多台后端，顺便让链路权值跟着负载动起来。
 
 ## 1. 为什么需要它

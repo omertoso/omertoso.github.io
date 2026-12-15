@@ -3,11 +3,14 @@ title: Mac Mini 安装 HomeAssistant
 published: 2024-12-28
 description: ''
 image: ''
-tags: ['智能家居']
-category: ''
-draft: false 
+tags:
+- 实战
+category: 系统与运维
+subcategory: Home Assistant
+draft: false
 lang: ''
 ---
+
 
 # 前言
 

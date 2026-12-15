@@ -1,14 +1,18 @@
 ---
-title: "SDN 架构与核心理念"
+title: SDN 架构与核心理念
 published: 2026-12-15
 updated: 2026-12-15
-description: "讲清 SDN 为什么要把控制面和数据面拆开、拆开之后五层各自负责什么，以及这种拆分带来的收益与代价。"
-image: ""
-tags: ["SDN", "架构", "控制器", "入门"]
-category: "网络与安全"
+description: 讲清 SDN 为什么要把控制面和数据面拆开、拆开之后五层各自负责什么，以及这种拆分带来的收益与代价。
+image: ''
+tags:
+- 入门
+- 架构
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：讲清 SDN 为什么要把控制面和数据面拆开、拆开之后五层各自负责什么，以及这种拆分带来的收益与代价。
 
 ## 1. 为什么需要它

@@ -1,14 +1,18 @@
 ---
-title: "Docker 排障常用命令：从日志、网络到持久化的十个场景"
+title: Docker 排障常用命令：从日志、网络到持久化的十个场景
 published: 2026-12-15
 updated: 2026-12-15
-description: "按运行时、构建、网络、存储与资源几个方向整理 Docker CLI，再用十个典型故障串起定位顺序和修复方法。"
-image: ""
-tags: ["Docker", "CLI", "故障排查", "运维"]
-category: "DevOps 与云原生"
+description: 按运行时、构建、网络、存储与资源几个方向整理 Docker CLI，再用十个典型故障串起定位顺序和修复方法。
+image: ''
+tags:
+- 实战
+- 排错
+category: DevOps 与云原生
+subcategory: 容器与 Docker
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Docker 的命令很多，但日常用到的常常集中在几类：看容器是否还活着、读日志、进入容器确认环境、检查网络和挂载、看资源占用。麻烦在于，这些命令往往是一起用的——一个 502 可能要依次经过日志、DNS、监听地址和健康检查才能定位。本文先用一张命令地图集中常用入口，再用十个典型故障演示怎样把它们串成排查路径。示例中的 `api`、`postgres` 是 Compose 服务名，请按自己的项目替换。
 

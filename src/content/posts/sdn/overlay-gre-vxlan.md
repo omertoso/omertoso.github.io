@@ -1,14 +1,17 @@
 ---
-title: "Overlay 隧道 GRE 与 VxLAN"
+title: Overlay 隧道 GRE 与 VxLAN
 published: 2026-12-15
 updated: 2026-12-15
-description: "在不改动机房三层路由的前提下，用封装把分散的主机「骗」进同一个二层网络，顺便把不同租户隔开。"
-image: ""
-tags: ["SDN", "Overlay", "隧道", "进阶"]
-category: "网络与安全"
+description: 在不改动机房三层路由的前提下，用封装把分散的主机「骗」进同一个二层网络，顺便把不同租户隔开。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：在不改动机房三层路由的前提下，用封装把分散的主机「骗」进同一个二层网络，顺便把不同租户隔开。
 
 ## 1. 为什么需要它

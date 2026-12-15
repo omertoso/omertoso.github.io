@@ -1,14 +1,18 @@
 ---
-title: "网络攻防导读"
+title: 网络攻防导读
 published: 2026-12-15
 updated: 2026-12-15
-description: "把「攻击者怎么做」与「防守者怎么挡」放在同一条链上，而不是各学一套工具。"
-image: ""
-tags: ["导读", "网络安全", "入门"]
-category: "网络与安全"
+description: 把「攻击者怎么做」与「防守者怎么挡」放在同一条链上，而不是各学一套工具。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 网络攻击与防范
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把「攻击者怎么做」与「防守者怎么挡」放在同一条链上，而不是各学一套工具。
 
 ## 这个领域在讲什么

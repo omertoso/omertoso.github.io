@@ -1,14 +1,18 @@
 ---
-title: "用 ip netns 和 veth 理解 Docker 网络隔离"
+title: 用 ip netns 和 veth 理解 Docker 网络隔离
 published: 2026-12-15
 updated: 2026-12-15
-description: "从 Linux 网络命名空间出发，手工创建 veth 与网桥，再回到 docker bridge 的查看与验证，理解容器网络的基本链路。"
-image: ""
-tags: ["Docker", "Linux", "Network Namespace", "veth", "网络"]
-category: "DevOps 与云原生"
+description: 从 Linux 网络命名空间出发，手工创建 veth 与网桥，再回到 docker bridge 的查看与验证，理解容器网络的基本链路。
+image: ''
+tags:
+- 进阶
+- 实战
+category: DevOps 与云原生
+subcategory: 容器与 Docker
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 容器里的 `ip addr` 往往只看到 `lo` 和 `eth0`，宿主机上却多出 `docker0` 和一对对 `veth` 网卡。这种差异来自 Linux 的网络命名空间。与其背 Docker 网络命令，不如先用 `ip` 手工搭一个最小模型：两个网络命名空间、一条 veth 虚拟线缆，再加一张网桥，然后把每一步对应回 Docker 的做法。
 

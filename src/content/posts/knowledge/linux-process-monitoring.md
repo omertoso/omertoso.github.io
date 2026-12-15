@@ -1,14 +1,18 @@
 ---
-title: "Linux 进程管理与系统监控：从 ps、top 到负载与端口排查"
+title: Linux 进程管理与系统监控：从 ps、top 到负载与端口排查
 published: 2026-12-15
 updated: 2026-12-15
-description: "梳理进程状态与生命周期，讲清 ps、top、htop、信号与 nice 的用法，并给出负载、内存、磁盘 I/O 和端口占用的排查命令。"
-image: ""
-tags: ["Linux", "进程管理", "系统监控", "性能排查", "运维"]
-category: "DevOps 与云原生"
+description: 梳理进程状态与生命周期，讲清 ps、top、htop、信号与 nice 的用法，并给出负载、内存、磁盘 I/O 和端口占用的排查命令。
+image: ''
+tags:
+- 进阶
+- 排错
+category: DevOps 与云原生
+subcategory: Linux 系统
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 进程和系统监控要解决两类问题：一是「这个服务还在不在、为什么退出」，二是「机器为什么变慢」。前者关心进程状态、父子关系和信号，后者关心 CPU、内存、磁盘 I/O、网络与内核日志。
 

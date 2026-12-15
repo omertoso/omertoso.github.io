@@ -1,14 +1,17 @@
 ---
-title: "手写简易 Web 浏览器"
+title: 手写简易 Web 浏览器
 published: 2026-12-15
 updated: 2026-12-15
-description: "从地址栏回车到页面出现，中间只有五步；用 Socket 走一遍，再用 Qt 内核走一遍，浏览器就不再是黑盒。"
-image: ""
-tags: ["网络编程", "HTTP", "浏览器", "PyQt5", "实战"]
-category: "网络与安全"
+description: 从地址栏回车到页面出现，中间只有五步；用 Socket 走一遍，再用 Qt 内核走一遍，浏览器就不再是黑盒。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：从地址栏回车到页面出现，中间只有五步；用 Socket 走一遍，再用 Qt 内核走一遍，浏览器就不再是黑盒。
 
 ## 1. 为什么需要它

@@ -1,14 +1,17 @@
 ---
-title: "Phase 1：框架搭建期——把目标变成可执行基线"
+title: Phase 1：框架搭建期——把目标变成可执行基线
 published: 2026-12-15
 updated: 2026-12-15
-description: "围绕需求、WBS、进度、成本与风险搭建基线，说明 Phase 1 的活动顺序、交付文档、出口门禁和常见误区。"
-image: ""
-tags: ["PMP", "项目管理", "项目规划", "WBS"]
-category: "项目管理"
+description: 围绕需求、WBS、进度、成本与风险搭建基线，说明 Phase 1 的活动顺序、交付文档、出口门禁和常见误区。
+image: ''
+tags:
+- 实战
+category: 项目管理
+subcategory: 框架与阶段
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 章程只告诉你“要做什么”，Phase 1 要把这句话变成团队可以执行、也可以检查的计划。本阶段大约持续到第 2 至 6 周，核心是产出范围、进度、成本三个基线，并识别主要风险。计划不必一次做到最细，但必须足以支撑决策，并且有明确的变更入口。
 

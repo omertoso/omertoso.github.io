@@ -1,14 +1,18 @@
 ---
-title: "软件定义网络导读"
+title: 软件定义网络导读
 published: 2026-12-15
 updated: 2026-12-15
-description: "用「一个控制器、一条流表、一条隧道」三个抓手，把 SDN 从概念落到可运行的系统。"
-image: ""
-tags: ["导读", "SDN", "入门"]
-category: "网络与安全"
+description: 用「一个控制器、一条流表、一条隧道」三个抓手，把 SDN 从概念落到可运行的系统。
+image: ''
+tags:
+- 入门
+- 学习路线
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用「一个控制器、一条流表、一条隧道」三个抓手，把 SDN 从概念落到可运行的系统。
 
 ## 这个领域在讲什么

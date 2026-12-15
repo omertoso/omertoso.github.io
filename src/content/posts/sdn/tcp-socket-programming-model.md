@@ -1,14 +1,17 @@
 ---
-title: "TCP Socket 编程模型"
+title: TCP Socket 编程模型
 published: 2026-12-15
 updated: 2026-12-15
-description: "用一套「服务端监听、客户端连接、双方读写字节流」的模型，把应用数据可靠地送到对端。"
-image: ""
-tags: ["网络编程", "Socket", "TCP", "入门"]
-category: "网络与安全"
+description: 用一套「服务端监听、客户端连接、双方读写字节流」的模型，把应用数据可靠地送到对端。
+image: ''
+tags:
+- 入门
+category: 网络与安全
+subcategory: 网络编程基础
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：用一套「服务端监听、客户端连接、双方读写字节流」的模型，把应用数据可靠地送到对端。
 
 ## 1. 为什么需要它

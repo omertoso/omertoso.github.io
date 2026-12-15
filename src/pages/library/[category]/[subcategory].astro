@@ -1,0 +1,69 @@
+---
+import ArchivePanel from '@components/ArchivePanel.astro'
+import PageHero from '@components/common/PageHero.astro'
+import SectionHeading from '@components/common/SectionHeading.astro'
+import MainGridLayout from '@layouts/MainGridLayout.astro'
+import { getLibraryTree, type LibraryCategory, type LibrarySubcategory } from '@utils/library-utils'
+
+export async function getStaticPaths() {
+  const categories = await getLibraryTree()
+  return categories.flatMap((category) =>
+    category.subcategories.map((subcategory) => ({
+      params: { category: category.slug, subcategory: subcategory.slug },
+      props: { category, subcategory },
+    })),
+  )
+}
+
+const { category, subcategory } = Astro.props as {
+  category: LibraryCategory
+  subcategory: LibrarySubcategory
+}
+---
+
+<MainGridLayout
+  title={`${subcategory.name} · ${category.name} · 知识库`}
+  description={`${subcategory.name}：${subcategory.description}`}
+>
+  <PageHero
+    eyebrow="Knowledge Topic"
+    title={subcategory.name}
+    description={subcategory.description}
+    count={subcategory.count}
+    countLabel="篇文章"
+    icon={category.icon}
+    crumbs={[
+      { label: '知识库', href: '/library/' },
+      { label: category.name, href: `/library/${category.slug}/` },
+      { label: subcategory.name },
+    ]}
+  />
+
+  <section class="mb-5" aria-label="同领域的其他主题">
+    <SectionHeading eyebrow="Sibling topics" title={`${category.name} 的其他主题`} />
+    <div class="flex flex-wrap gap-2">
+      {
+        category.subcategories
+          .filter((item) => item.slug !== subcategory.slug)
+          .map((item) => (
+            <a
+              href={item.href}
+              class="inline-flex items-center gap-2 rounded-xl border border-black/[0.05] bg-black/[0.02] px-3 py-2 text-sm font-bold text-75 transition hover:border-[var(--primary)]/25 hover:bg-[var(--btn-plain-bg-hover)] hover:text-[var(--primary)] dark:border-white/[0.06] dark:bg-white/[0.02]"
+            >
+              {item.name}
+              <span class="text-xs font-semibold text-30">{item.count}</span>
+            </a>
+          ))
+      }
+    </div>
+  </section>
+
+  <section>
+    <SectionHeading eyebrow="Articles" title="本主题文章" />
+    <ArchivePanel
+      categories={[category.name]}
+      subcategories={[subcategory.name]}
+      class="mb-4"
+    />
+  </section>
+</MainGridLayout>

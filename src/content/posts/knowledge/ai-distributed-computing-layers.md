@@ -1,14 +1,18 @@
 ---
-title: "AI 分布式计算、训练与推理：从资源池到并行策略"
+title: AI 分布式计算、训练与推理：从资源池到并行策略
 published: 2026-12-15
 updated: 2026-12-15
-description: "从 AI 网关、模型服务到 GPU 资源池，梳理分布式推理与训练的分层架构、并行方式和网络约束。"
-image: ""
-tags: ["AI Infra", "分布式计算", "Kubernetes", "推理", "训练"]
-category: "DevOps 与云原生"
+description: 从 AI 网关、模型服务到 GPU 资源池，梳理分布式推理与训练的分层架构、并行方式和网络约束。
+image: ''
+tags:
+- 进阶
+- 架构
+category: DevOps 与云原生
+subcategory: AI 与 Prompt
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 几台机器各跑一个模型，再加一个统一入口，这是很多团队验证多模型服务的起点。若目标变成“多机共享算力，同时支撑训练和推理”，考虑的重点就不只是选几台服务器，而是搭一套可调度、可扩展的 AI 基础设施。
 

@@ -4,7 +4,6 @@ import type {
   ProfileConfig,
   SiteConfig,
 } from './types/config'
-import { LinkPreset } from './types/config'
 
 export const siteConfig: SiteConfig = {
   title: 'Omertoso',
@@ -39,13 +38,22 @@ export const siteConfig: SiteConfig = {
 
 export const navBarConfig: NavBarConfig = {
   links: [
-    LinkPreset.Home,
+    {
+      name: '首页',
+      url: '/',
+    },
+    {
+      name: '知识库',
+      url: '/library/',
+    },
     {
       name: '项目',
       url: '/projects/',
     },
-    LinkPreset.Archive,
-    LinkPreset.About,
+    {
+      name: '关于',
+      url: '/about/',
+    },
     {
       name: 'GitHub',
       url: 'https://github.com/omertoso',     // Internal links should not include the base path, as it is automatically added

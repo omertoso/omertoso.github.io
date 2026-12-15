@@ -1,14 +1,18 @@
 ---
-title: "Docker 的架构与运行机制：从镜像分层到容器隔离"
+title: Docker 的架构与运行机制：从镜像分层到容器隔离
 published: 2026-12-15
 updated: 2026-12-15
-description: "梳理镜像、容器与仓库的关系，解释 Docker Engine 如何借助分层文件系统、Namespace 与 Cgroups 运行容器，并串起存储、网络与 Compose。"
-image: ""
-tags: ["Docker", "容器", "架构", "Namespace", "DevOps"]
-category: "DevOps 与云原生"
+description: 梳理镜像、容器与仓库的关系，解释 Docker Engine 如何借助分层文件系统、Namespace 与 Cgroups 运行容器，并串起存储、网络与 Compose。
+image: ''
+tags:
+- 入门
+- 架构
+category: DevOps 与云原生
+subcategory: 容器与 Docker
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 很多人第一次用 Docker，是从一句 `docker run nginx` 开始的。命令很短，但要真正用得住，需要知道它背后有哪些对象、镜像为什么能复用、容器又为什么能互相隔离。本文按“对象—引擎—镜像—容器—数据—网络—编排—交付”的顺序，搭一个整体框架。
 

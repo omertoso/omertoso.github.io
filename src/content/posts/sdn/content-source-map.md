@@ -1,14 +1,17 @@
 ---
-title: "内容来源映射"
+title: 内容来源映射
 published: 2026-12-15
 updated: 2026-12-15
-description: "记录每篇对外文章由哪些原始素材提炼而来，用于覆盖度检查与后续维护。"
-image: ""
-tags: ["附录", "维护", "知识库", "入门"]
-category: "网络与安全"
+description: 记录每篇对外文章由哪些原始素材提炼而来，用于覆盖度检查与后续维护。
+image: ''
+tags:
+- 参考
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：记录每篇对外文章由哪些原始素材提炼而来，用于覆盖度检查与后续维护。
 
 ## 1. 网络编程

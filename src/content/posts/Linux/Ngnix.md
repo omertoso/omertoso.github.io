@@ -1,13 +1,17 @@
 ---
-title: Ngnix
+title: Nginx 基础与安装笔记
 published: 2024-12-23
 description: ''
 image: ''
-tags: ['Ngnix']
-category: 'Linux'
-draft: false 
+tags:
+- 入门
+- 参考
+category: DevOps 与云原生
+subcategory: Nginx
+draft: false
 lang: ''
 ---
+
 
 ### Nginx 基础概念
 

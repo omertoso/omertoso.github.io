@@ -1,14 +1,17 @@
 ---
-title: "OVSDB 南向配置协议"
+title: OVSDB 南向配置协议
 published: 2026-12-15
 updated: 2026-12-15
-description: "OpenFlow 管「包怎么转发」，OVSDB 管「交换机长什么样」——用 JSON-RPC 远程读写 OVS 的配置数据库，建网桥、加端口、限速都不需要登录设备。"
-image: ""
-tags: ["SDN", "OVSDB", "Open vSwitch", "进阶"]
-category: "网络与安全"
+description: OpenFlow 管「包怎么转发」，OVSDB 管「交换机长什么样」——用 JSON-RPC 远程读写 OVS 的配置数据库，建网桥、加端口、限速都不需要登录设备。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：OpenFlow 管「包怎么转发」，OVSDB 管「交换机长什么样」——用 JSON-RPC 远程读写 OVS 的配置数据库，建网桥、加端口、限速都不需要登录设备。
 
 ## 1. 为什么需要它

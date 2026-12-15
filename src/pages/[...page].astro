@@ -1,14 +1,16 @@
 ---
 import type { GetStaticPaths } from 'astro'
-import { Icon } from 'astro-icon/components'
 import PostPage from '../components/PostPage.astro'
+import SectionHeading from '../components/common/SectionHeading.astro'
 import Pagination from '../components/control/Pagination.astro'
+import KnowledgeQuickNav from '../components/library/KnowledgeQuickNav.astro'
 import ProjectCard from '../components/showcase/ProjectCard.astro'
 import ShowcaseHero from '../components/showcase/ShowcaseHero.astro'
 import { PAGE_SIZE } from '../constants/constants'
 import { projects } from '../data/projects'
 import MainGridLayout from '../layouts/MainGridLayout.astro'
 import { getSortedPosts } from '../utils/content-utils'
+import { getLibraryTree } from '../utils/library-utils'
 import { url } from '../utils/url-utils'
 
 export const getStaticPaths = (async ({ paginate }) => {
@@ -22,23 +24,22 @@ const { page } = Astro.props
 const len = page.data.length
 const isHomePage = page.currentPage === 1
 const featuredProjects = projects.filter((project) => project.featured !== false)
+const libraryCategories = isHomePage ? await getLibraryTree() : []
 ---
 
 <MainGridLayout>
     {isHomePage && <ShowcaseHero />}
 
     {isHomePage && (
-        <section class="mb-5" aria-labelledby="showcase-projects-heading">
-            <div class="mb-3 flex items-end justify-between gap-3 px-1">
-                <div>
-                    <p class="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-30">Selected work</p>
-                    <h2 id="showcase-projects-heading" class="mt-0.5 text-xl font-bold text-90">精选项目</h2>
-                </div>
-                <a href={url('/projects/')} class="inline-flex items-center gap-1 pb-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75">
-                    全部项目
-                    <Icon name="material-symbols:arrow-forward-rounded" class="text-[1.05rem]" />
-                </a>
-            </div>
+        <section class="mb-5">
+            <SectionHeading eyebrow="Knowledge Library" title="知识库" href={url('/library/')} linkLabel="完整目录" />
+            <KnowledgeQuickNav categories={libraryCategories} />
+        </section>
+    )}
+
+    {isHomePage && (
+        <section class="mb-5">
+            <SectionHeading eyebrow="Selected work" title="精选项目" href={url('/projects/')} linkLabel="全部项目" />
             <div class="grid gap-4 md:grid-cols-2">
                 {featuredProjects.map((project, index) => (
                     <ProjectCard
@@ -53,15 +54,7 @@ const featuredProjects = projects.filter((project) => project.featured !== false
     )}
 
     {isHomePage && (
-        <div class="mb-3 flex items-end justify-between gap-3 px-1">
-            <div>
-                <p class="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-30">Latest writing</p>
-                <h2 class="mt-0.5 text-xl font-bold text-90">最新文章</h2>
-            </div>
-            <a href={url('/archive/')} class="pb-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75">
-                查看归档
-            </a>
-        </div>
+        <SectionHeading eyebrow="Latest writing" title="最新文章" href={url('/archive/')} linkLabel="查看归档" />
     )}
 
     <PostPage page={page}></PostPage>

@@ -1,14 +1,17 @@
 ---
-title: "Python 到 DevOps 的 90 天学习计划"
+title: Python 到 DevOps 的 90 天学习计划
 published: 2026-12-15
 updated: 2026-12-15
-description: "一份 12 周的 Python 到 DevOps 学习计划，覆盖编码恢复、运维自动化、容器化、CI/CD 与作品集。"
-image: ""
-tags: ["Python", "DevOps", "学习计划", "CI-CD"]
-category: "DevOps 与云原生"
+description: 一份 12 周的 Python 到 DevOps 学习计划，覆盖编码恢复、运维自动化、容器化、CI/CD 与作品集。
+image: ''
+tags:
+- 学习路线
+category: DevOps 与云原生
+subcategory: Python 自动化
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 如果已经学过 Python 但一段时间没写代码，或者想从 IT 支持岗位转向基础设施自动化，这份 90 天计划可以作为一个可执行的自学框架。它分成三个阶段：恢复编码手感、补齐运维自动化、再把项目工程化。周次与时长只是建议，可以按基础与可用时间调整；目标不是读完多少内容，而是持续产出可运行的小项目。
 

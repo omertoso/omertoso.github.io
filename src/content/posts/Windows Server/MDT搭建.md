@@ -3,10 +3,13 @@ title: MDT 搭建
 published: 2024-12-12
 description: ''
 image: ''
-tags: [MDT]
-category: Windows Server
-draft: false 
+tags:
+- 实战
+category: 系统与运维
+subcategory: Windows Server
+draft: false
 ---
+
 
 # MDT是什么
 

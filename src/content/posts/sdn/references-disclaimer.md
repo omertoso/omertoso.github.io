@@ -1,14 +1,17 @@
 ---
-title: "参考资料与免责声明"
+title: 参考资料与免责声明
 published: 2026-12-15
 updated: 2026-12-15
-description: "说明这套知识库的知识来自哪里、边界在哪、引用时该注意什么。"
-image: ""
-tags: ["附录", "知识库", "入门"]
-category: "网络与安全"
+description: 说明这套知识库的知识来自哪里、边界在哪、引用时该注意什么。
+image: ''
+tags:
+- 参考
+category: 网络与安全
+subcategory: 导读与附录
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：说明这套知识库的知识来自哪里、边界在哪、引用时该注意什么。
 
 ## 1. 内容来源

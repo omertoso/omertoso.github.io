@@ -1,14 +1,17 @@
 ---
-title: "IT Ops 与桌面运维：岗位全景、能力模型与成长路线"
+title: IT Ops 与桌面运维：岗位全景、能力模型与成长路线
 published: 2026-12-15
 updated: 2026-12-15
-description: "从企业 IT 组织分工出发，梳理 IT Ops 与桌面运维的岗位族、L1–L3 职责、能力模型、技术栈、认证与转型路径。"
-image: ""
-tags: ["IT Ops", "桌面运维", "职业发展", "IT 服务管理", "EUC"]
-category: "IT 服务与运维"
+description: 从企业 IT 组织分工出发，梳理 IT Ops 与桌面运维的岗位族、L1–L3 职责、能力模型、技术栈、认证与转型路径。
+image: ''
+tags:
+- 学习路线
+category: IT 服务与运维
+subcategory: IT Ops 与职业成长
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 IT Ops（IT Operations，IT 运维）描述的是让 IT 服务稳定、安全、可恢复地交付给业务的一整套日常工作：响应故障、管理终端和基础设施、维护身份与权限、执行变更、监控系统，以及管理资产与知识。它既包含服务器、网络、云平台和数据库等后端设施，也包含用户每天直接接触的电脑、手机、邮箱与会议设备。
 

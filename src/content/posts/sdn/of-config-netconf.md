@@ -1,14 +1,17 @@
 ---
-title: "OF-Config 与 NETCONF"
+title: OF-Config 与 NETCONF
 published: 2026-12-15
 updated: 2026-12-15
-description: "给纯 OpenFlow 交换机补上一条「配置通道」——用 NETCONF 承载，用 YANG 建模，管端口、队列和能力，而不碰转发行为。"
-image: ""
-tags: ["SDN", "OF-Config", "NETCONF", "进阶"]
-category: "网络与安全"
+description: 给纯 OpenFlow 交换机补上一条「配置通道」——用 NETCONF 承载，用 YANG 建模，管端口、队列和能力，而不碰转发行为。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：给纯 OpenFlow 交换机补上一条「配置通道」——用 NETCONF 承载，用 YANG 建模，管端口、队列和能力，而不碰转发行为。
 
 ## 1. 为什么需要它

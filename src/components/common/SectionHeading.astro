@@ -1,0 +1,31 @@
+---
+import { Icon } from 'astro-icon/components'
+
+interface Props {
+  eyebrow?: string
+  title: string
+  href?: string
+  linkLabel?: string
+  class?: string
+}
+
+const { eyebrow, title, href, linkLabel = '查看全部', class: className } = Astro.props
+---
+
+<div class:list={['mb-3 flex items-end justify-between gap-3 px-1', className]}>
+  <div>
+    {eyebrow && (
+      <p class="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-30">{eyebrow}</p>
+    )}
+    <h2 class="mt-0.5 text-xl font-bold text-90">{title}</h2>
+  </div>
+  {href && (
+    <a
+      href={href}
+      class="inline-flex items-center gap-1 pb-1 text-sm font-bold text-[var(--primary)] transition hover:opacity-75"
+    >
+      {linkLabel}
+      <Icon name="material-symbols:arrow-forward-rounded" class="text-[1.05rem]" />
+    </a>
+  )}
+</div>

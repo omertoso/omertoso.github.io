@@ -1,5 +1,6 @@
 import i18nKey from '@i18n/i18nKey'
 import { i18n } from '@i18n/translation'
+import { categoryByName, findSubcategoryDef } from '../data/knowledge-taxonomy'
 
 export function pathsEqual(path1: string, path2: string) {
   const normalizedPath1 = path1.replace(/^\/|\/$/g, '').toLowerCase()
@@ -17,9 +18,19 @@ export function getPostUrlBySlug(slug: string): string {
 }
 
 export function getCategoryUrl(category: string): string {
+  const categoryDef = categoryByName.get(category)
+  if (categoryDef)
+    return url(`/library/${categoryDef.slug}/`)
   if (category === i18n(i18nKey.uncategorized))
     return url('/archive/category/uncategorized/')
   return url(`/archive/category/${category}/`)
+}
+
+export function getSubcategoryUrl(category: string, subcategory: string): string {
+  const categoryDef = categoryByName.get(category)
+  const subcategoryDef = categoryDef && findSubcategoryDef(categoryDef, subcategory)
+  if (!categoryDef || !subcategoryDef) return getCategoryUrl(category)
+  return url(`/library/${categoryDef.slug}/${subcategoryDef.slug}/`)
 }
 
 export function getDir(path: string): string {

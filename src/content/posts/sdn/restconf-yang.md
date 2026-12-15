@@ -1,14 +1,17 @@
 ---
-title: "RESTCONF 与 YANG 北向接口"
+title: RESTCONF 与 YANG 北向接口
 published: 2026-12-15
 updated: 2026-12-15
-description: "把控制器的能力用「YANG 描述的数据树 + HTTP 动词」暴露出来，让自动化脚本不必依赖某个厂商的私有 API。"
-image: ""
-tags: ["SDN", "控制器", "RESTCONF", "进阶"]
-category: "网络与安全"
+description: 把控制器的能力用「YANG 描述的数据树 + HTTP 动词」暴露出来，让自动化脚本不必依赖某个厂商的私有 API。
+image: ''
+tags:
+- 进阶
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把控制器的能力用「YANG 描述的数据树 + HTTP 动词」暴露出来，让自动化脚本不必依赖某个厂商的私有 API。
 
 ## 1. 为什么需要它

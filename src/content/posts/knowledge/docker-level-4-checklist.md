@@ -1,14 +1,18 @@
 ---
-title: "Docker 学习地图：从会用到理解 L4 的能力清单"
+title: Docker 学习地图：从会用到理解 L4 的能力清单
 published: 2026-12-15
 updated: 2026-12-15
-description: "把 Docker 学习拆成六个层级，逐项列出从跑起容器到理解分层、Namespace 与 Cgroups 的自检清单。"
-image: ""
-tags: ["Docker", "容器", "学习路线", "DevOps"]
-category: "DevOps 与云原生"
+description: 把 Docker 学习拆成六个层级，逐项列出从跑起容器到理解分层、Namespace 与 Cgroups 的自检清单。
+image: ''
+tags:
+- 清单
+- 学习路线
+category: DevOps 与云原生
+subcategory: 容器与 Docker
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Docker 的学习很容易停在“能跑起来”这一步：会拉镜像、会启动容器，也能用 Compose 一次拉起几个服务。再往下走，难点就从命令变成了机制——镜像为什么能复用，容器之间为什么互不看见，资源限制到底落在哪一层。下面这张学习地图把 Docker 分成六层，并给出每一层可以自检的问题。
 

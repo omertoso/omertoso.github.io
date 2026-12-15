@@ -1,14 +1,17 @@
 ---
-title: "DevOps 与云原生系列导读"
+title: DevOps 与云原生系列导读
 published: 2026-12-15
 updated: 2026-12-15
-description: "DevOps 与云原生系列的文章地图：按 Linux、Docker、Nginx、CI/CD、Kubernetes 与 AI 基础设施整理阅读顺序。"
-image: ""
-tags: ["DevOps", "云原生", "Kubernetes", "系列导读"]
-category: "DevOps 与云原生"
+description: DevOps 与云原生系列的文章地图：按 Linux、Docker、Nginx、CI/CD、Kubernetes 与 AI 基础设施整理阅读顺序。
+image: ''
+tags:
+- 学习路线
+category: DevOps 与云原生
+subcategory: 系列导读
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 这是一份 DevOps 与云原生系列的学习地图。内容从 Linux 基础出发，经过容器、Web 入口、CI/CD 和 Kubernetes，再延伸到 Python 自动化与 AI 基础设施。每篇文章都可以单独阅读，也可以按下面的顺序串成一条学习路线。
 

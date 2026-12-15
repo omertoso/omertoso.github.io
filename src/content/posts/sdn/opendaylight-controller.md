@@ -1,14 +1,17 @@
 ---
-title: "OpenDaylight 控制器实践"
+title: OpenDaylight 控制器实践
 published: 2026-12-15
 updated: 2026-12-15
-description: "把一个真实的 Java 控制器从解压、启动、装组件到下发第一条流表走通，搞清 Karaf、MD-SAL 与 RESTCONF 三者的关系。"
-image: ""
-tags: ["SDN", "控制器", "OpenDaylight", "实战"]
-category: "网络与安全"
+description: 把一个真实的 Java 控制器从解压、启动、装组件到下发第一条流表走通，搞清 Karaf、MD-SAL 与 RESTCONF 三者的关系。
+image: ''
+tags:
+- 实战
+category: 网络与安全
+subcategory: 软件定义网络
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 > **一句话定位**：把一个真实的 Java 控制器从解压、启动、装组件到下发第一条流表走通，搞清 Karaf、MD-SAL 与 RESTCONF 三者的关系。
 
 ## 1. 为什么需要它

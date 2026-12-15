@@ -1,14 +1,17 @@
 ---
-title: "从零搭建 CI/CD：GitHub Actions、Docker 与自托管 Runner"
+title: 从零搭建 CI/CD：GitHub Actions、Docker 与自托管 Runner
 published: 2026-12-15
 updated: 2026-12-15
-description: "以 Node.js 应用为例，用 GitHub Actions、Docker 与自托管 Runner 串起测试、镜像构建、部署与回滚，并整理排障和安全要点。"
-image: ""
-tags: ["CI-CD", "GitHub Actions", "Docker", "自动化部署", "DevOps"]
-category: "DevOps 与云原生"
+description: 以 Node.js 应用为例，用 GitHub Actions、Docker 与自托管 Runner 串起测试、镜像构建、部署与回滚，并整理排障和安全要点。
+image: ''
+tags:
+- 实战
+category: DevOps 与云原生
+subcategory: CI/CD
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 很多团队并不是没有自动化，而是自动化只覆盖了「本地能跑」：代码合并后才手动构建，上线前才手动测试，回滚时靠记忆找上一版镜像。CI/CD 要解决的是这种不可重复：让每次提交都经过同一套验证和发布步骤，并留下可追踪的产物。
 

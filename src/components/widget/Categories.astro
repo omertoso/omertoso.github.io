@@ -4,13 +4,14 @@ import WidgetLayout from './WidgetLayout.astro'
 import { i18n } from '../../i18n/translation'
 import I18nKey from '../../i18n/i18nKey'
 import { getCategoryList } from '../../utils/content-utils'
-import { getCategoryUrl } from '../../utils/url-utils'
+import { getCategoryUrl, url } from '../../utils/url-utils'
 import ButtonLink from '../control/ButtonLink.astro'
+import { Icon } from 'astro-icon/components'
 
 const categories = await getCategoryList()
 
 const COLLAPSED_HEIGHT = '7.5rem'
-const COLLAPSE_THRESHOLD = 5
+const COLLAPSE_THRESHOLD = 9
 
 const isCollapsed = categories.length >= COLLAPSE_THRESHOLD
 
@@ -34,4 +35,8 @@ const style = Astro.props.style
             {c.name}
         </ButtonLink>
     )}
+    <a href={url('/library/')} class="mt-2 inline-flex items-center gap-1 px-2 pb-2 pt-1 text-xs font-bold text-[var(--primary)] transition hover:opacity-75">
+        全部领域与主题
+        <Icon name="material-symbols:arrow-forward-rounded" class="text-[1rem]" />
+    </a>
 </WidgetLayout>

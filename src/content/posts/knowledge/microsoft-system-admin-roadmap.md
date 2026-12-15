@@ -1,14 +1,17 @@
 ---
-title: "Microsoft 系统管理员学习路线：从 PowerShell 到 MD-102、MS-102 与 AZ-802"
+title: Microsoft 系统管理员学习路线：从 PowerShell 到 MD-102、MS-102 与 AZ-802
 published: 2026-12-15
 updated: 2026-12-15
-description: "面向 Windows 与 Microsoft 365 系统管理员的学习路线：用 PowerShell 和本地实验打底，再深入 MD-102、MS-102 与 AZ-802。"
-image: ""
-tags: ["Microsoft", "系统管理员", "MD-102", "MS-102", "AZ-802", "学习路线"]
-category: "IT 服务与运维"
+description: 面向 Windows 与 Microsoft 365 系统管理员的学习路线：用 PowerShell 和本地实验打底，再深入 MD-102、MS-102 与 AZ-802。
+image: ''
+tags:
+- 学习路线
+category: IT 服务与运维
+subcategory: IT Ops 与职业成长
 draft: false
-lang: "zh_CN"
+lang: zh_CN
 ---
+
 
 Microsoft 系统管理员的工作通常横跨两块：一边是本地 Windows Server、Active Directory、组策略、文件服务等传统基础设施，另一边是 Microsoft 365、Entra ID、Intune、Defender 与 Purview 等云服务。想把这条线学扎实，比较自然的顺序是：先用 PowerShell 和一个小型实验环境打底，再按 MD-102 学习终端管理，按 MS-102 学习租户、身份、安全与合规，最后根据岗位需要决定是否深入 Windows Server 的 AZ-802 方向。
 
